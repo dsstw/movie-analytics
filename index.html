@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Analytics</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            MovieAnalytics
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#movies">Фильмы</a></li>
+            <li><a href="#analytics">Аналитика</a></li>
+            <li><a href="#recommendations">Рекомендации</a></li>
+        </ul>
+
+    </nav>
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Открой мир кино с Big Data</h1>
+
+            <p>
+                Современная платформа аналитики фильмов
+                в стиле Netflix на Django
+            </p>
+
+            <a href="#movies">
+                <button>Смотреть фильмы</button>
+            </a>
+
+        </div>
+
+    </section>
+
+    <section class="movies-section" id="movies">
+
+        <h2>Популярные фильмы</h2>
+
+        <div class="movie-grid">
+
+            <div class="movie-card">
+
+                <img src="https://naked-science.ru/wp-content/uploads/2021/04/1_TSfkUTsHUK3ZD5MH-QRc_Q.jpeg" alt="">
+
+                <div class="movie-info">
+                    <h3>Интерстеллар</h3>
+                    <p>⭐ 8.9</p>
+                </div>
+
+            </div>
+
+            <div class="movie-card">
+
+                <img src="https://upload.wikimedia.org/wikipedia/ru/thumb/b/bc/Poster_Inception_film_2010.jpg/250px-Poster_Inception_film_2010.jpg" alt="">
+
+                <div class="movie-info">
+                    <h3>Начало</h3>
+                    <p>⭐ 8.8</p>
+                </div>
+
+            </div>
+
+            <div class="movie-card">
+
+                <img src="https://avatars.mds.yandex.net/get-kinopoisk-image/1900788/fb35416f-3b0d-4b96-bc65-cf6923f9e329/220x330" alt="">
+
+                <div class="movie-info">
+                    <h3>Во все тяжкие</h3>
+                    <p>⭐ 9.5</p>
+                </div>
+
+            </div>
+
+            <div class="movie-card">
+
+                <img src="https://avatars.mds.yandex.net/get-kinopoisk-image/6201401/a3083748-bfab-410f-a223-8d355f4b0c95/600x900" alt="">
+
+                <div class="movie-info">
+                    <h3>Тьма</h3>
+                    <p>⭐ 8.7</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="analytics-section" id="analytics">
+
+        <h2>Панель аналитики</h2>
+
+        <div class="chart-container">
+            <canvas id="moviesChart"></canvas>
+        </div>
+
+    </section>
+
+    <section class="movies-section" id="recommendations">
+
+        <h2>Рекомендуемые фильмы</h2>
+
+        <div class="movie-grid">
+
+            <div class="movie-card">
+
+                <img src="https://upload.wikimedia.org/wikipedia/ru/f/f1/%D0%94%D1%8E%D0%BD%D0%B0_%D0%BE%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%BE%D1%81%D1%82%D0%B5%D1%80.jpg" alt="">
+
+                <div class="movie-info">
+                    <h3>Дюна</h3>
+                    <p>⭐ 8.5</p>
+                </div>
+
+            </div>
+
+            <div class="movie-card">
+
+                <img src="https://upload.wikimedia.org/wikipedia/ru/b/bf/%D0%9E%D0%BF%D0%BF%D0%B5%D0%BD%D0%B3%D0%B5%D0%B9%D0%BC%D0%B5%D1%80_%D1%84%D0%B8%D0%BB%D1%8C%D0%BC_%D0%BF%D0%BE%D1%81%D1%82%D0%B5%D1%80.jpg" alt="">
+
+                <div class="movie-info">
+                    <h3>Оппенгеймер</h3>
+                    <p>⭐ 8.6</p>
+                </div>
+
+            </div>
+
+            <div class="movie-card">
+
+                <img src="https://upload.wikimedia.org/wikipedia/ru/6/6f/%D0%94%D0%B6%D0%BE%D0%BA%D0%B5%D1%80_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC_%D0%A2%D0%BE%D0%B4%D0%B4%D0%B0_%D0%A4%D0%B8%D0%BB%D0%BB%D0%B8%D0%BF%D1%81%D0%B0%29.jpg" alt="">
+
+                <div class="movie-info">
+                    <h3>Джокер</h3>
+                    <p>⭐ 8.4</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
